@@ -1,0 +1,18 @@
+# Ignore everything except the files listed here: this folder also holds
+# signing keys, SDKs, raw logs and other people's apps.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/PROTOCOL.md
+!/echelon_live.py
+!/echelon_ble.py
+!/ride-app/
+!/tools/
+/ride-app/build/
+*.keystore
+*.jks
+*.apk
+*.dex
+__pycache__/
+.DS_Store

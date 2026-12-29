@@ -1,0 +1,48 @@
+Scanning for the bike (up to 15 s)...
+Found ECHEX-4S
+Connected
+12:12:01.652 -> op=A1  f0 a1 00 91                             device info
+12:12:01.835 <- op=A1  f0 a1 06 01 0b 00 33 0c 03 e5           device info
+12:12:02.133 <- op=D1  f0 d1 09 00 00 00 00 00 00 00 00 00 ca  cadence=0 rpm  elapsed=0:00  revs=0  hr=0
+12:12:02.236 -> op=A3  f0 a3 00 93                             query A3
+12:12:02.434 <- op=A3  f0 a3 02 20 01 b6                       query A3
+12:12:02.834 -> op=A1  f0 a1 00 91                             device info
+12:12:02.944 <- op=A1  f0 a1 06 01 0b 00 33 0c 03 e5           device info
+12:12:03.153 <- op=D1  f0 d1 09 00 00 00 00 00 00 00 00 00 ca  cadence=0 rpm  elapsed=0:00  revs=0  hr=0
+12:12:03.345 -> op=B0  f0 b0 01 01 a2                          WORKOUT START
+12:12:03.965 <- op=D0  f0 d0 01 01 c2                          workout state=1
+12:12:04.144 <- op=D1  f0 d1 09 00 00 00 00 00 00 00 00 00 ca  cadence=0 rpm  elapsed=0:00  revs=0  hr=0
+12:12:04.263 <- op=D2  f0 d2 01 01 c4                          RESISTANCE=1
+12:12:05.133 <- op=D1  f0 d1 09 00 01 00 00 00 01 00 00 00 cc  cadence=0 rpm  elapsed=0:01  revs=1  hr=0
+12:12:06.153 <- op=D1  f0 d1 09 00 02 00 00 00 01 00 00 00 cd  cadence=0 rpm  elapsed=0:02  revs=1  hr=0
+12:12:07.143 <- op=D1  f0 d1 09 00 03 00 00 00 01 00 00 00 ce  cadence=0 rpm  elapsed=0:03  revs=1  hr=0
+12:12:08.133 <- op=D1  f0 d1 09 00 04 00 00 00 02 00 1c 00 ec  cadence=28 rpm  elapsed=0:04  revs=2  hr=0
+12:12:09.243 <- op=D1  f0 d1 09 00 05 00 00 00 03 00 1e 00 f0  cadence=30 rpm  elapsed=0:05  revs=3  hr=0
+12:12:10.143 <- op=D1  f0 d1 09 00 06 00 00 00 03 00 22 00 f5  cadence=34 rpm  elapsed=0:06  revs=3  hr=0
+12:12:11.133 <- op=D1  f0 d1 09 00 07 00 00 00 04 00 27 00 fc  cadence=39 rpm  elapsed=0:07  revs=4  hr=0
+12:12:12.153 <- op=D1  f0 d1 09 00 08 00 00 00 05 00 2a 00 01  cadence=42 rpm  elapsed=0:08  revs=5  hr=0
+12:12:13.143 <- op=D1  f0 d1 09 00 09 00 00 00 05 00 2c 00 04  cadence=44 rpm  elapsed=0:09  revs=5  hr=0
+12:12:13.533 <- op=8B  f0 8b 02 01 00 7e                       KNOB TURN direction=1 (byte2=0)
+12:12:14.163 <- op=D1  f0 d1 09 00 0a 00 00 00 06 00 29 00 03  cadence=41 rpm  elapsed=0:10  revs=6  hr=0
+12:12:14.344 <- op=D2  f0 d2 01 02 c5                          RESISTANCE=2
+12:12:15.153 <- op=D1  f0 d1 09 00 0b 00 00 00 07 00 26 00 02  cadence=38 rpm  elapsed=0:11  revs=7  hr=0
+12:12:15.753 <- op=8B  f0 8b 02 01 00 7e                       KNOB TURN direction=1 (byte2=0)
+12:12:16.233 <- op=D1  f0 d1 09 00 0c 00 00 00 07 00 22 00 ff  cadence=34 rpm  elapsed=0:12  revs=7  hr=0
+12:12:16.323 <- op=D2  f0 d2 01 03 c6                          RESISTANCE=3
+12:12:17.163 <- op=D1  f0 d1 09 00 0d 00 00 00 07 00 20 00 fe  cadence=32 rpm  elapsed=0:13  revs=7  hr=0
+12:12:17.343 <- op=8B  f0 8b 02 02 00 7f                       KNOB TURN direction=2 (byte2=0)
+12:12:18.243 <- op=D1  f0 d1 09 00 0e 00 00 00 08 00 1d 00 fd  cadence=29 rpm  elapsed=0:14  revs=8  hr=0
+12:12:18.333 <- op=D2  f0 d2 01 02 c5                          RESISTANCE=2
+12:12:19.233 <- op=D1  f0 d1 09 00 0f 00 00 00 08 00 17 00 f8  cadence=23 rpm  elapsed=0:15  revs=8  hr=0
+12:12:19.443 <- op=8B  f0 8b 02 02 00 7f                       KNOB TURN direction=2 (byte2=0)
+12:12:20.223 <- op=D1  f0 d1 09 00 10 00 00 00 08 00 15 00 f7  cadence=21 rpm  elapsed=0:16  revs=8  hr=0
+12:12:20.343 <- op=D2  f0 d2 01 01 c4                          RESISTANCE=1
+12:12:21.244 <- op=D1  f0 d1 09 00 11 00 00 00 08 00 15 00 f8  cadence=21 rpm  elapsed=0:17  revs=8  hr=0
+12:12:22.234 <- op=D1  f0 d1 09 00 12 00 00 00 08 00 00 00 e4  cadence=0 rpm  elapsed=0:18  revs=8  hr=0
+12:12:23.224 <- op=D1  f0 d1 09 00 13 00 00 00 09 00 00 00 e6  cadence=0 rpm  elapsed=0:19  revs=9  hr=0
+12:12:24.244 <- op=D1  f0 d1 09 00 14 00 00 00 09 00 00 00 e7  cadence=0 rpm  elapsed=0:20  revs=9  hr=0
+12:12:25.234 <- op=D1  f0 d1 09 00 15 00 00 00 09 00 00 00 e8  cadence=0 rpm  elapsed=0:21  revs=9  hr=0
+12:12:26.223 <- op=D1  f0 d1 09 00 16 00 00 00 09 00 00 00 e9  cadence=0 rpm  elapsed=0:22  revs=9  hr=0
+12:12:27.245 <- op=D1  f0 d1 09 00 17 00 00 00 09 00 00 00 ea  cadence=0 rpm  elapsed=0:23  revs=9  hr=0
+12:12:28.237 <- op=D1  f0 d1 09 00 18 00 00 00 09 00 00 00 eb  cadence=0 rpm  elapsed=0:24  revs=9  hr=0
+12:12:29.225 <- op=D1  f0 d1 09 00 19 00 00 00 09 00 00 00 ec  cadence=0 rpm  elapsed=0:25  revs=9  hr=0

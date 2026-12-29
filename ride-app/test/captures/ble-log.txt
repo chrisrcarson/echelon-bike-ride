@@ -1,0 +1,74 @@
+Scanning for the bike (up to 15 s)...
+Found ECHEX-4S
+Connected
+12:09:06.720 -> op=A1  f0 a1 00 91                             device info
+12:09:06.901 <- op=A1  f0 a1 06 01 0b 00 33 0c 03 e5           device info
+12:09:07.200 <- op=D1  f0 d1 09 00 00 00 00 00 00 00 00 00 ca  cadence=0 rpm  elapsed=0:00  count=0  hr=0
+12:09:07.301 -> op=A3  f0 a3 00 93                             query A3
+12:09:07.411 <- op=A3  f0 a3 02 20 01 b6                       query A3
+12:09:07.812 -> op=A1  f0 a1 00 91                             device info
+12:09:07.921 <- op=A1  f0 a1 06 01 0b 00 33 0c 03 e5           device info
+12:09:08.220 <- op=D1  f0 d1 09 00 00 00 00 00 00 00 00 00 ca  cadence=0 rpm  elapsed=0:00  count=0  hr=0
+12:09:08.322 -> op=B0  f0 b0 01 01 a2                          WORKOUT START
+12:09:09.032 <- op=D0  f0 d0 01 01 c2                          unknown opcode
+12:09:09.211 <- op=D1  f0 d1 09 00 00 00 00 00 00 00 00 00 ca  cadence=0 rpm  elapsed=0:00  count=0  hr=0
+12:09:09.420 <- op=D2  f0 d2 01 01 c4                          RESISTANCE=1
+12:09:10.200 <- op=D1  f0 d1 09 00 01 00 00 00 00 00 00 00 cb  cadence=0 rpm  elapsed=0:01  count=0  hr=0
+12:09:11.221 <- op=D1  f0 d1 09 00 02 00 00 00 00 00 00 00 cc  cadence=0 rpm  elapsed=0:02  count=0  hr=0
+12:09:12.210 <- op=D1  f0 d1 09 00 03 00 00 00 00 00 00 00 cd  cadence=0 rpm  elapsed=0:03  count=0  hr=0
+12:09:13.231 <- op=D1  f0 d1 09 00 04 00 00 00 00 00 00 00 ce  cadence=0 rpm  elapsed=0:04  count=0  hr=0
+12:09:14.220 <- op=D1  f0 d1 09 00 05 00 00 00 00 00 00 00 cf  cadence=0 rpm  elapsed=0:05  count=0  hr=0
+12:09:15.210 <- op=D1  f0 d1 09 00 06 00 00 00 00 00 00 00 d0  cadence=0 rpm  elapsed=0:06  count=0  hr=0
+12:09:16.230 <- op=D1  f0 d1 09 00 07 00 00 00 00 00 00 00 d1  cadence=0 rpm  elapsed=0:07  count=0  hr=0
+12:09:17.220 <- op=D1  f0 d1 09 00 08 00 00 00 00 00 00 00 d2  cadence=0 rpm  elapsed=0:08  count=0  hr=0
+12:09:18.300 <- op=D1  f0 d1 09 00 09 00 00 00 01 00 00 00 d4  cadence=0 rpm  elapsed=0:09  count=1  hr=0
+12:09:19.230 <- op=D1  f0 d1 09 00 0a 00 00 00 01 00 00 00 d5  cadence=0 rpm  elapsed=0:10  count=1  hr=0
+12:09:20.310 <- op=D1  f0 d1 09 00 0b 00 00 00 01 00 00 00 d6  cadence=0 rpm  elapsed=0:11  count=1  hr=0
+12:09:21.301 <- op=D1  f0 d1 09 00 0c 00 00 00 02 00 1a 00 f2  cadence=26 rpm  elapsed=0:12  count=2  hr=0
+12:09:22.320 <- op=D1  f0 d1 09 00 0d 00 00 00 03 00 1a 00 f4  cadence=26 rpm  elapsed=0:13  count=3  hr=0
+12:09:23.311 <- op=D1  f0 d1 09 00 0e 00 00 00 03 00 1d 00 f8  cadence=29 rpm  elapsed=0:14  count=3  hr=0
+12:09:24.300 <- op=D1  f0 d1 09 00 0f 00 00 00 04 00 21 00 fe  cadence=33 rpm  elapsed=0:15  count=4  hr=0
+12:09:25.321 <- op=D1  f0 d1 09 00 10 00 00 00 05 00 27 00 06  cadence=39 rpm  elapsed=0:16  count=5  hr=0
+12:09:26.311 <- op=D1  f0 d1 09 00 11 00 00 00 05 00 2b 00 0b  cadence=43 rpm  elapsed=0:17  count=5  hr=0
+12:09:27.300 <- op=D1  f0 d1 09 00 12 00 00 00 06 00 2f 00 11  cadence=47 rpm  elapsed=0:18  count=6  hr=0
+12:09:28.320 <- op=D1  f0 d1 09 00 13 00 00 00 07 00 31 00 15  cadence=49 rpm  elapsed=0:19  count=7  hr=0
+12:09:29.310 <- op=D1  f0 d1 09 00 14 00 00 00 08 00 31 00 17  cadence=49 rpm  elapsed=0:20  count=8  hr=0
+12:09:30.330 <- op=D1  f0 d1 09 00 15 00 00 00 08 00 2e 00 15  cadence=46 rpm  elapsed=0:21  count=8  hr=0
+12:09:31.321 <- op=D1  f0 d1 09 00 16 00 00 00 09 00 29 00 12  cadence=41 rpm  elapsed=0:22  count=9  hr=0
+12:09:32.311 <- op=D1  f0 d1 09 00 17 00 00 00 0a 00 28 00 13  cadence=40 rpm  elapsed=0:23  count=10  hr=0
+12:09:33.300 <- op=D1  f0 d1 09 00 18 00 00 00 0a 00 23 00 0f  cadence=35 rpm  elapsed=0:24  count=10  hr=0
+12:09:34.320 <- op=D1  f0 d1 09 00 19 00 00 00 0b 00 20 00 0e  cadence=32 rpm  elapsed=0:25  count=11  hr=0
+12:09:35.312 <- op=D1  f0 d1 09 00 1a 00 00 00 0b 00 1e 00 0d  cadence=30 rpm  elapsed=0:26  count=11  hr=0
+12:09:36.301 <- op=D1  f0 d1 09 00 1b 00 00 00 0b 00 1d 00 0d  cadence=29 rpm  elapsed=0:27  count=11  hr=0
+12:09:37.320 <- op=D1  f0 d1 09 00 1c 00 00 00 0c 00 1b 00 0d  cadence=27 rpm  elapsed=0:28  count=12  hr=0
+12:09:38.310 <- op=D1  f0 d1 09 00 1d 00 00 00 0c 00 1a 00 0d  cadence=26 rpm  elapsed=0:29  count=12  hr=0
+12:09:39.332 <- op=D1  f0 d1 09 00 1e 00 00 00 0d 00 1d 00 12  cadence=29 rpm  elapsed=0:30  count=13  hr=0
+12:09:40.321 <- op=D1  f0 d1 09 00 1f 00 00 00 0e 00 21 00 18  cadence=33 rpm  elapsed=0:31  count=14  hr=0
+12:09:41.401 <- op=D1  f0 d1 09 00 20 00 00 00 0e 00 23 00 1b  cadence=35 rpm  elapsed=0:32  count=14  hr=0
+12:09:42.331 <- op=D1  f0 d1 09 00 21 00 00 00 0f 00 26 00 20  cadence=38 rpm  elapsed=0:33  count=15  hr=0
+12:09:43.320 <- op=D1  f0 d1 09 00 22 00 00 00 10 00 28 00 24  cadence=40 rpm  elapsed=0:34  count=16  hr=0
+12:09:44.400 <- op=D1  f0 d1 09 00 23 00 00 00 10 00 28 00 25  cadence=40 rpm  elapsed=0:35  count=16  hr=0
+12:09:45.331 <- op=D1  f0 d1 09 00 24 00 00 00 11 00 26 00 25  cadence=38 rpm  elapsed=0:36  count=17  hr=0
+12:09:46.411 <- op=D1  f0 d1 09 00 25 00 00 00 11 00 21 00 21  cadence=33 rpm  elapsed=0:37  count=17  hr=0
+12:09:47.402 <- op=D1  f0 d1 09 00 26 00 00 00 11 00 21 00 22  cadence=33 rpm  elapsed=0:38  count=17  hr=0
+12:09:48.422 <- op=D1  f0 d1 09 00 27 00 00 00 12 00 1c 00 1f  cadence=28 rpm  elapsed=0:39  count=18  hr=0
+12:09:49.411 <- op=D1  f0 d1 09 00 28 00 00 00 12 00 17 00 1b  cadence=23 rpm  elapsed=0:40  count=18  hr=0
+12:09:50.401 <- op=D1  f0 d1 09 00 29 00 00 00 12 00 17 00 1c  cadence=23 rpm  elapsed=0:41  count=18  hr=0
+12:09:51.421 <- op=D1  f0 d1 09 00 2a 00 00 00 12 00 17 00 1d  cadence=23 rpm  elapsed=0:42  count=18  hr=0
+12:09:52.412 <- op=D1  f0 d1 09 00 2b 00 00 00 12 00 00 00 07  cadence=0 rpm  elapsed=0:43  count=18  hr=0
+12:09:53.400 <- op=D1  f0 d1 09 00 2c 00 00 00 12 00 00 00 08  cadence=0 rpm  elapsed=0:44  count=18  hr=0
+12:09:54.511 <- op=D1  f0 d1 09 00 2d 00 00 00 12 00 00 00 09  cadence=0 rpm  elapsed=0:45  count=18  hr=0
+12:09:55.414 <- op=D1  f0 d1 09 00 2e 00 00 00 12 00 00 00 0a  cadence=0 rpm  elapsed=0:46  count=18  hr=0
+12:09:56.402 <- op=D1  f0 d1 09 00 2f 00 00 00 12 00 00 00 0b  cadence=0 rpm  elapsed=0:47  count=18  hr=0
+12:09:57.422 <- op=D1  f0 d1 09 00 30 00 00 00 12 00 00 00 0c  cadence=0 rpm  elapsed=0:48  count=18  hr=0
+12:09:58.531 <- op=D1  f0 d1 09 00 31 00 00 00 12 00 00 00 0d  cadence=0 rpm  elapsed=0:49  count=18  hr=0
+12:09:59.431 <- op=D1  f0 d1 09 00 32 00 00 00 12 00 00 00 0e  cadence=0 rpm  elapsed=0:50  count=18  hr=0
+12:10:00.421 <- op=D1  f0 d1 09 00 33 00 00 00 12 00 00 00 0f  cadence=0 rpm  elapsed=0:51  count=18  hr=0
+12:10:01.592 <- op=D1  f0 d1 09 00 34 00 00 00 12 00 00 00 10  cadence=0 rpm  elapsed=0:52  count=18  hr=0
+12:10:02.402 <- op=D1  f0 d1 09 00 35 00 00 00 12 00 00 00 11  cadence=0 rpm  elapsed=0:53  count=18  hr=0
+12:10:03.512 <- op=D1  f0 d1 09 00 36 00 00 00 12 00 00 00 12  cadence=0 rpm  elapsed=0:54  count=18  hr=0
+12:10:04.441 <- op=D1  f0 d1 09 00 37 00 00 00 12 00 00 00 13  cadence=0 rpm  elapsed=0:55  count=18  hr=0
+12:10:05.611 <- op=D1  f0 d1 09 00 38 00 00 00 12 00 00 00 14  cadence=0 rpm  elapsed=0:56  count=18  hr=0
+12:10:06.421 <- op=D1  f0 d1 09 00 39 00 00 00 12 00 00 00 15  cadence=0 rpm  elapsed=0:57  count=18  hr=0
+12:10:07.711 <- op=D1  f0 d1 09 00 3a 00 00 00 12 00 00 00 16  cadence=0 rpm  elapsed=0:58  count=18  hr=0
+12:10:08.461 <- op=D1  f0 d1 09 00 3b 00 00 00 12 00 00 00 17  cadence=0 rpm  elapsed=0:59  count=18  hr=0
